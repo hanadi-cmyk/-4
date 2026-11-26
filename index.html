@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة سوق الجوف الزراعية الذكية | البوابة الرسمية ومعرض الـ 58 واجهة</title>
+  
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/cairo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Cairo', 'sans-serif'] },
+          colors: {
+            agro: { 50: '#f0fdf4', 100: '#dcfce7', 600: '#16a34a', 700: '#15803d', 800: '#166534', 900: '#14532d', 950: '#052e16' },
+            harvest: { 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706', 700: '#b45309' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+    .hero-glow {
+      background: radial-gradient(circle at 50% 30%, rgba(22, 163, 74, 0.25) 0%, rgba(5, 46, 22, 0) 70%);
+    }
+  </style>
+
+  <!-- Platform Core Script -->
+  <script src="assets/js/platform.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-800 selection:text-white">
+
+  <!-- ==================== 1. TOP HEADER / NAVBAR ==================== -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-agro-700 to-agro-900 text-white flex items-center justify-center text-2xl shadow-lg shadow-agro-800/25 group-hover:scale-105 transition">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+        <div>
+          <span class="text-xl font-black text-agro-950 block leading-tight tracking-tight">سوق الجوف الزراعي</span>
+          <span class="text-[11px] text-harvest-600 font-bold block">منصة التسويق والاستثمار الذكية</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden xl:flex items-center gap-7 text-xs font-bold text-slate-600">
+        <a href="pages/03_سوق_المحاصيل_الرئيسي.html" class="hover:text-agro-800 transition py-1">سوق المحاصيل</a>
+        <a href="pages/17_خريطة_المحاصيل_الجغرافية_GIS.html" class="hover:text-agro-800 transition py-1">الخريطة GIS</a>
+        <a href="pages/11_بوابة_المستثمر_والفرص.html" class="hover:text-agro-800 transition py-1">الفرص الاستثمارية</a>
+        <a href="pages/19_دليل_أسطول_خدمات_النقل.html" class="hover:text-agro-800 transition py-1">أسطول النقل</a>
+        <a href="pages/08_المساعد_الزراعي_الذكي_AI.html" class="text-emerald-700 hover:text-emerald-900 transition py-1 flex items-center gap-1.5">
+          <i class="fa-solid fa-robot text-amber-500"></i>
+          المساعد الذكي AI
+        </a>
+        <a href="#screens-section" class="bg-emerald-100/70 text-emerald-900 px-3 py-1.5 rounded-full hover:bg-emerald-200 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-layer-group text-emerald-700"></i>
+          دليل الـ 58 واجهة
+        </a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <a href="pages/01_تسجيل_الدخول.html" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-bold text-xs hover:bg-slate-100 transition">
+          تسجيل الدخول
+        </a>
+        <a href="pages/02_إنشاء_حساب_واختيار_الدور.html" class="px-5 py-2.5 rounded-xl bg-agro-800 hover:bg-agro-900 text-white font-bold text-xs shadow-lg shadow-agro-800/20 transition flex items-center gap-2">
+          <i class="fa-solid fa-user-plus text-[10px]"></i>
+          انضم كشريك
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section class="relative bg-gradient-to-b from-agro-950 via-agro-900 to-agro-950 text-white py-20 px-4 overflow-hidden hero-glow">
+    <div class="max-w-6xl mx-auto text-center space-y-6 relative z-10">
+      
+      <!-- Announcement Badge -->
+      <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 px-4 py-1.5 rounded-full text-xs font-bold shadow-inner">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span>المنظومة الرقمية الشاملة الأولى للقطاع الزراعي في محافظة الجوف (اليمن)</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight">
+        من حقول الجوف الخصبة إلى كل الأسواق...<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-harvest-400 to-amber-300">
+          تسويق مباشر، استثمار واعد، ودعم ذكي بالـ AI
+        </span>
+      </h1>
+
+      <p class="max-w-3xl mx-auto text-slate-200 text-sm sm:text-base font-medium leading-relaxed">
+        منصة وطنية متكاملة تربط <strong>المزارعين، كبار التجار، المستثمرين، وأساطيل النقل المبرد</strong> بدون وسطاء، مع خدمات التوثيق الرقمي، الخرائط الجغرافية GIS، وتشخيص آفات النبات بالرؤية الحاسوبية.
+      </p>
+
+      <!-- Quick Search Bar -->
+      <div class="max-w-3xl mx-auto bg-white/95 backdrop-blur-md p-2 rounded-3xl shadow-2xl flex flex-col sm:flex-row items-center gap-2 text-slate-800">
+        <div class="flex-1 flex items-center gap-3 px-4 w-full">
+          <i class="fa-solid fa-magnifying-glass text-slate-400 text-sm"></i>
+          <input type="text" id="hero-search-input" placeholder="ابحث عن محصول: قمح بلدي، تمور خلاص، رمان، سمسم، طماطم..." class="w-full text-xs sm:text-sm font-semibold outline-none bg-transparent">
+        </div>
+        <select class="text-xs bg-slate-100 rounded-2xl px-4 py-3 font-bold text-slate-700 outline-none w-full sm:w-auto border border-slate-200">
+          <option>كافة مديريات الجوف</option>
+          <option>الحزم (مركز المحافظة)</option>
+          <option>المتون (حوض وادي الخارد)</option>
+          <option>الخلق (واحات النخيل)</option>
+          <option>الزاهر (السهول الزراعية)</option>
+          <option>خب والشعف</option>
+          <option>برط العنان</option>
+        </select>
+        <a href="pages/03_سوق_المحاصيل_الرئيسي.html" class="w-full sm:w-auto px-7 py-3 bg-agro-800 hover:bg-agro-900 text-white rounded-2xl text-xs sm:text-sm font-bold shadow-lg transition flex items-center justify-center gap-2 whitespace-nowrap">
+          <span>استعراض السوق</span>
+          <i class="fa-solid fa-arrow-left text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Quick Platform Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto pt-8 text-center text-xs">
+        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-4 rounded-2xl">
+          <div class="text-3xl font-black text-amber-400">58</div>
+          <div class="text-emerald-200 font-bold mt-1">واجهة متكاملة وشاملة</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-4 rounded-2xl">
+          <div class="text-3xl font-black text-emerald-400">+450</div>
+          <div class="text-emerald-200 font-bold mt-1">مزرعة معتمدة وموثقة</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-4 rounded-2xl">
+          <div class="text-3xl font-black text-sky-400">+1,200</div>
+          <div class="text-emerald-200 font-bold mt-1">طن محاصيل جاهزة للطلب</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-4 rounded-2xl">
+          <div class="text-3xl font-black text-purple-400">100%</div>
+          <div class="text-emerald-200 font-bold mt-1">ربط مباشر بدون عمولات</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 3. ROLE SIMULATOR HUB ==================== -->
+  <section class="py-16 px-4 bg-slate-100 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto space-y-8">
+      
+      <div class="text-center space-y-2 max-w-2xl mx-auto">
+        <span class="text-xs font-black text-agro-800 bg-agro-100 px-3 py-1 rounded-full uppercase tracking-wider">محاكي الأدوار التفاعلي</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">جرّب المنظومة من منظور أي مستخدم بنقرة واحدة</h2>
+        <p class="text-xs text-slate-600 font-medium">تم تصميم المنظومة بهندسة منفصلة تلبي احتياجات كل أطراف المعادلة الزراعية بدقة</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+        
+        <!-- Role 1: Farmer -->
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-emerald-600 transition flex flex-col justify-between space-y-4 group">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl group-hover:bg-emerald-800 group-hover:text-white transition">
+              <i class="fa-solid fa-wheat-awn"></i>
+            </div>
+            <h3 class="font-black text-base text-slate-900">بوابة المزارع</h3>
+            <p class="text-slate-500 text-xs leading-relaxed">
+              إضافة المحاصيل، إدارة المخزون، استلام عروض الشراء، والمساعد الزراعي الذكي.
+            </p>
+          </div>
+          <a href="pages/05_لوحة_تحكم_المزارع.html" onclick="window.SouqPlatform && window.SouqPlatform.setRole('farmer')" class="w-full py-2.5 bg-emerald-50 hover:bg-emerald-800 hover:text-white text-emerald-800 font-bold rounded-xl text-center text-xs transition border border-emerald-200">
+            دخول تجريبي كمزارع ←
+          </a>
+        </div>
+
+        <!-- Role 2: Trader -->
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-600 transition flex flex-col justify-between space-y-4 group">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-xl group-hover:bg-amber-800 group-hover:text-white transition">
+              <i class="fa-solid fa-store"></i>
+            </div>
+            <h3 class="font-black text-base text-slate-900">بوابة التاجر</h3>
+            <p class="text-slate-500 text-xs leading-relaxed">
+              تصفح الجملة، تقديم طلبات الشراء، تتبع الشحنات، وحجز النقل المبرد المعتمد.
+            </p>
+          </div>
+          <a href="pages/09_لوحة_تحكم_التاجر.html" onclick="window.SouqPlatform && window.SouqPlatform.setRole('trader')" class="w-full py-2.5 bg-amber-50 hover:bg-amber-800 hover:text-white text-amber-900 font-bold rounded-xl text-center text-xs transition border border-amber-200">
+            دخول تجريبي كتاجر ←
+          </a>
+        </div>
+
+        <!-- Role 3: Investor -->
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-sky-600 transition flex flex-col justify-between space-y-4 group">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-800 flex items-center justify-center text-xl group-hover:bg-sky-800 group-hover:text-white transition">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="font-black text-base text-slate-900">بوابة المستثمر</h3>
+            <p class="text-slate-500 text-xs leading-relaxed">
+              استكشاف مشاريع الأراضي الزراعية بالجوف، دراسات الجدوى، وتقديم مقترحات الشراكة.
+            </p>
+          </div>
+          <a href="pages/40_لوحة_تحكم_المستثمر_الزراعي.html" onclick="window.SouqPlatform && window.SouqPlatform.setRole('investor')" class="w-full py-2.5 bg-sky-50 hover:bg-sky-800 hover:text-white text-sky-900 font-bold rounded-xl text-center text-xs transition border border-sky-200">
+            دخول تجريبي كمستثمر ←
+          </a>
+        </div>
+
+        <!-- Role 4: Carrier -->
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-purple-600 transition flex flex-col justify-between space-y-4 group">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-800 flex items-center justify-center text-xl group-hover:bg-purple-800 group-hover:text-white transition">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3 class="font-black text-base text-slate-900">بوابة الناقل</h3>
+            <p class="text-slate-500 text-xs leading-relaxed">
+              إدارة أسطول الشاحنات، استقبال طلبات الشحن اللوجستي، وتحديد خطوط السير.
+            </p>
+          </div>
+          <a href="pages/12_بوابة_الناقل_وإدارة_الشاحنة.html" onclick="window.SouqPlatform && window.SouqPlatform.setRole('carrier')" class="w-full py-2.5 bg-purple-50 hover:bg-purple-800 hover:text-white text-purple-900 font-bold rounded-xl text-center text-xs transition border border-purple-200">
+            دخول تجريبي كناقل ←
+          </a>
+        </div>
+
+        <!-- Role 5: Admin -->
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-rose-600 transition flex flex-col justify-between space-y-4 group">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center text-xl group-hover:bg-rose-800 group-hover:text-white transition">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <h3 class="font-black text-base text-slate-900">لوحة المشرف</h3>
+            <p class="text-slate-500 text-xs leading-relaxed">
+              الرقابة المركزية، تدقيق صكوك KYC، مراجعة دقة الـ AI، وإدارة النزاعات.
+            </p>
+          </div>
+          <a href="pages/14_لوحة_تحكم_المشرف_العام.html" onclick="window.SouqPlatform && window.SouqPlatform.setRole('admin')" class="w-full py-2.5 bg-rose-50 hover:bg-rose-800 hover:text-white text-rose-900 font-bold rounded-xl text-center text-xs transition border border-rose-200">
+            دخول تجريبي كمشرف ←
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4. FEATURED CROPS SHOWCASE ==================== -->
+  <section class="py-16 px-4 max-w-7xl mx-auto space-y-8">
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b border-slate-200 pb-5">
+      <div>
+        <span class="text-xs font-black text-harvest-600 uppercase tracking-wider">سوق الجملة المباشر</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">أحدث محاصيل الجوف المتاحة للطلب الفوري</h2>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="pages/17_خريطة_المحاصيل_الجغرافية_GIS.html" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-bold transition flex items-center gap-2">
+          <i class="fa-solid fa-map-location-dot text-emerald-700"></i>
+          <span>عرض بالخريطة GIS</span>
+        </a>
+        <a href="pages/03_سوق_المحاصيل_الرئيسي.html" class="px-4 py-2 rounded-xl bg-agro-800 hover:bg-agro-900 text-white text-xs font-bold transition flex items-center gap-2">
+          <span>كافة المحاصيل (18+)</span>
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Crop Card 1 -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="assets/images/photo-1574323347407-f5e1ad6d020b.jpg" onerror="this.src='https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 right-3 bg-emerald-800 text-white text-[10px] font-black px-2.5 py-1 rounded-full">نخب ممتاز (درجة 1)</span>
+            <span class="absolute bottom-3 left-3 bg-slate-900/80 backdrop-blur-md text-amber-300 text-xs font-bold px-2.5 py-1 rounded-xl">
+              <i class="fa-solid fa-star text-[10px]"></i> 4.9 (42 تقييم)
+            </span>
+          </div>
+          <div class="p-5 space-y-3">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-black text-slate-900 text-base">قمح بلدي صلب (الجوف الأصيل)</h3>
+                <div class="text-xs text-slate-500 mt-0.5"><i class="fa-solid fa-location-dot text-emerald-700 ml-1"></i>مزرعة النور - الحزم</div>
+              </div>
+              <div class="text-left">
+                <span class="text-lg font-black text-agro-800 block">22,000 <span class="text-xs font-normal">ر.ي</span></span>
+                <span class="text-[10px] text-slate-400">للكيس (50 كجم)</span>
+              </div>
+            </div>
+            <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-xs flex justify-between font-bold text-slate-700">
+              <span>الكمية المتاحة: <strong>350 كيس</strong></span>
+              <span>تاريخ الحصاد: <strong>أكتوبر 2026</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 pt-0 flex gap-2">
+          <a href="pages/10_نافذة_تقديم_طلب_شراء.html" class="flex-1 py-2.5 bg-agro-800 hover:bg-agro-900 text-white font-bold text-xs rounded-xl text-center shadow transition">
+            تقديم طلب شراء
+          </a>
+          <a href="pages/04_تفاصيل_المحصول_الكاملة.html" class="px-4 py-2.5 border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-xs rounded-xl text-center transition">
+            التفاصيل
+          </a>
+        </div>
+      </div>
+
+      <!-- Crop Card 2 -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="assets/images/dates.jpg" onerror="this.src='https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 right-3 bg-amber-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full">تمور فاخرة</span>
+            <span class="absolute bottom-3 left-3 bg-slate-900/80 backdrop-blur-md text-amber-300 text-xs font-bold px-2.5 py-1 rounded-xl">
+              <i class="fa-solid fa-star text-[10px]"></i> 4.8 (31 تقييم)
+            </span>
+          </div>
+          <div class="p-5 space-y-3">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-black text-slate-900 text-base">تمر خلاص الجوف الفاخر</h3>
+                <div class="text-xs text-slate-500 mt-0.5"><i class="fa-solid fa-location-dot text-emerald-700 ml-1"></i>مزارع النخيل الذهبية - المتون</div>
+              </div>
+              <div class="text-left">
+                <span class="text-lg font-black text-agro-800 block">24,000 <span class="text-xs font-normal">ر.ي</span></span>
+                <span class="text-[10px] text-slate-400">للكرتون (10 كجم)</span>
+              </div>
+            </div>
+            <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-xs flex justify-between font-bold text-slate-700">
+              <span>الكمية المتاحة: <strong>500 كرتون</strong></span>
+              <span>الموسم: <strong>جديد 2026</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 pt-0 flex gap-2">
+          <a href="pages/10_نافذة_تقديم_طلب_شراء.html" class="flex-1 py-2.5 bg-agro-800 hover:bg-agro-900 text-white font-bold text-xs rounded-xl text-center shadow transition">
+            تقديم طلب شراء
+          </a>
+          <a href="pages/04_تفاصيل_المحصول_الكاملة.html" class="px-4 py-2.5 border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-xs rounded-xl text-center transition">
+            التفاصيل
+          </a>
+        </div>
+      </div>
+
+      <!-- Crop Card 3 -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 overflow-hidden bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 right-3 bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full">طماطم حقلية</span>
+            <span class="absolute bottom-3 left-3 bg-slate-900/80 backdrop-blur-md text-amber-300 text-xs font-bold px-2.5 py-1 rounded-xl">
+              <i class="fa-solid fa-star text-[10px]"></i> 4.7 (19 تقييم)
+            </span>
+          </div>
+          <div class="p-5 space-y-3">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-black text-slate-900 text-base">طماطم وادي الخارد الصلبة</h3>
+                <div class="text-xs text-slate-500 mt-0.5"><i class="fa-solid fa-location-dot text-emerald-700 ml-1"></i>مزارع الزاهر - الجوف</div>
+              </div>
+              <div class="text-left">
+                <span class="text-lg font-black text-agro-800 block">6,500 <span class="text-xs font-normal">ر.ي</span></span>
+                <span class="text-[10px] text-slate-400">للسلة (20 كجم)</span>
+              </div>
+            </div>
+            <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-xs flex justify-between font-bold text-slate-700">
+              <span>الكمية المتاحة: <strong>800 سلة</strong></span>
+              <span>القطف: <strong>يومي طازج</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 pt-0 flex gap-2">
+          <a href="pages/10_نافذة_تقديم_طلب_شراء.html" class="flex-1 py-2.5 bg-agro-800 hover:bg-agro-900 text-white font-bold text-xs rounded-xl text-center shadow transition">
+            تقديم طلب شراء
+          </a>
+          <a href="pages/04_تفاصيل_المحصول_الكاملة.html" class="px-4 py-2.5 border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-xs rounded-xl text-center transition">
+            التفاصيل
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 5. SMART INNOVATION (GIS & AI HIGHLIGHTS) ==================== -->
+  <section class="py-16 px-4 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto space-y-12">
+      
+      <div class="text-center space-y-2 max-w-2xl mx-auto">
+        <span class="text-xs font-black text-emerald-400 uppercase tracking-wider">تقنيات متقدمة للزراعة الذكية</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white">الذكاء الاصطناعي ونظم GIS في خدمة مزارعي الجوف</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
+        
+        <!-- GIS Map Card -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 space-y-4 hover:border-emerald-500 transition">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <h3 class="text-base font-black text-white">خريطة المحاصيل الجغرافية (GIS)</h3>
+          <p class="text-slate-300 leading-relaxed">
+            استعراض مزارع الجوف المعتمدة على الخريطة التفاعلية، ومعرفة أماكن الحصاد وتوزيع المستودعات وتحديد بوابات التحميل بدقة GPS.
+          </p>
+          <a href="pages/17_خريطة_المحاصيل_الجغرافية_GIS.html" class="inline-flex items-center gap-1.5 text-emerald-400 font-bold hover:text-emerald-300 pt-2">
+            <span>فتح الخريطة التفاعلية</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+        <!-- AI Plant Scanner -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 space-y-4 hover:border-amber-500 transition">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-camera-retro"></i>
+          </div>
+          <h3 class="text-base font-black text-white">تشخيص أمراض النبات بالرؤية الحاسوبية</h3>
+          <p class="text-slate-300 leading-relaxed">
+            ارفع صورة لورقة المحصول المصابة (صدأ القمح، سوسة النخيل، البياض الدقيقي) ليقوم نموذج الـ AI بالتشخيص الفوري وتحديد خطة العلاج.
+          </p>
+          <a href="pages/34_أداة_فحص_وتشخيص_أمراض_النبات_بالرؤية_الحاسوبية.html" class="inline-flex items-center gap-1.5 text-amber-400 font-bold hover:text-amber-300 pt-2">
+            <span>تجربة فحص عينة الآن</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+        <!-- AI Agronomist Chat -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 space-y-4 hover:border-sky-500 transition">
+          <div class="w-12 h-12 rounded-2xl bg-sky-500/20 text-sky-400 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3 class="text-base font-black text-white">المساعد الزراعي الذكي المخصص للجوف</h3>
+          <p class="text-slate-300 leading-relaxed">
+            شات ذكي مدرب على طبيعة تربة ومناخ ومواسم الجوف، يجيب على استفسارات مواعيد البذر، التسميد، وحساب مقننات الري بدقة عالية.
+          </p>
+          <a href="pages/08_المساعد_الزراعي_الذكي_AI.html" class="inline-flex items-center gap-1.5 text-sky-400 font-bold hover:text-sky-300 pt-2">
+            <span>بدء محادثة استرشادية</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 6. MASTER DIRECTORY: ALL 58 SCREENS ==================== -->
+  <section id="screens-section" class="py-20 px-4 max-w-7xl mx-auto space-y-10">
+    
+    <div class="text-center space-y-3 max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-900 border border-emerald-300 px-4 py-1.5 rounded-full text-xs font-bold">
+        <i class="fa-solid fa-layer-group text-emerald-700"></i> المعرض الشامل الكامل لجميع الواجهات
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-black text-slate-900">فهرس كافة واجهات منصة الجوف الـ 58</h2>
+      <p class="text-xs sm:text-sm text-slate-600 font-medium">
+        جميع الشاشات الأساسية، لوحات التحكم، معالجات البيانات، النوافذ الشرطية المنبثقة (Modals)، حالات عدم الاتصال (Offline)، وشاشات الخطأ 404 مبرمجة وجاهزة للتصفح.
+      </p>
+    </div>
+
+    <!-- Search & Filter Controls -->
+    <div class="bg-white p-4 rounded-3xl border border-slate-200 shadow-sm space-y-3">
+      <div class="flex flex-col sm:flex-row gap-3 items-center">
+        <div class="relative flex-1 w-full">
+          <i class="fa-solid fa-magnifying-glass absolute right-4 top-3.5 text-slate-400 text-xs"></i>
+          <input type="text" id="catalog-search" placeholder="ابحث باسم الشاشة أو رقمها أو تخصصها (مثال: محاصيل، تسجيل، مزارع، شحن، بلاغ)..." class="w-full pr-11 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-xs outline-none focus:border-emerald-600 font-semibold text-slate-800">
+        </div>
+        <div class="text-xs font-bold text-slate-500 whitespace-nowrap">
+          إجمالي الواجهات: <span class="text-emerald-800 font-black text-sm" id="catalog-count">58</span> واجهة
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto text-xs py-1" id="catalog-filters">
+        <button data-filter="all" class="filter-pill px-4 py-2 rounded-xl font-bold bg-agro-800 text-white whitespace-nowrap shadow-sm">الكل (58)</button>
+        <button data-filter="البوابة العامة" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">1. البوابة العامة (10)</button>
+        <button data-filter="المصادقة والحسابات" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">2. المصادقة والحسابات (7)</button>
+        <button data-filter="منظومة المزارع" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">3. منظومة المزارع (13)</button>
+        <button data-filter="منظومة التاجر" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">4. منظومة التاجر (6)</button>
+        <button data-filter="منظومة المستثمر" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">5. منظومة المستثمر (4)</button>
+        <button data-filter="منظومة الناقل" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">6. منظومة الناقل (5)</button>
+        <button data-filter="الخدمات المشتركة" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">7. الخدمات المشتركة (5)</button>
+        <button data-filter="لوحة المشرف العام" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">8. لوحة المشرف (1)</button>
+        <button data-filter="الحالات الشرطية" class="filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap">9. النوافذ الشرطية (7)</button>
+      </div>
+    </div>
+
+    <!-- The 58 Screens Grid -->
+    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+      <!-- Populated dynamically by script below -->
+    </div>
+
+  </section>
+
+  <!-- ==================== 7. DATABASE SCHEMA & TECHNICAL DOCUMENTATION ==================== -->
+  <section class="py-16 px-4 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto space-y-8">
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div>
+          <span class="text-xs font-black text-agro-800 uppercase tracking-wider">البنية الهندسية للنظام</span>
+          <h2 class="text-2xl font-black text-slate-900">مخطط قاعدة البيانات والعلاقات العلائقية (ERD)</h2>
+          <p class="text-xs text-slate-600 mt-1">تصميم قاعدة البيانات وفق متطلبات دراسة التحليل (المستخدمين، المحاصيل، الصفقات، الشاحنات، البلاغات)</p>
+        </div>
+        <a href="pages/مخطط_قاعدة_البيانات_التفاعلي.html" class="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition flex items-center gap-2">
+          <i class="fa-solid fa-database text-emerald-400"></i>
+          <span>فتح مستعرض قاعدة البيانات التفاعلي</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-4 rounded-3xl border border-slate-200 shadow-sm overflow-hidden text-center">
+        <a href="assets/images/database_schema.jpg" target="_blank" title="انقر لتكبير المخطط">
+          <img src="assets/images/database_schema.jpg" alt="مخطط قاعدة بيانات منصة الجوف" class="max-h-96 mx-auto rounded-2xl object-contain border border-slate-100 hover:opacity-95 transition">
+        </a>
+        <div class="text-[11px] text-slate-400 font-bold mt-3">انقر على الصورة للاستعراض بالحجم الكامل</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-400 py-12 px-4 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+      
+      <div class="space-y-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-agro-800 text-white flex items-center justify-center text-xl">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <div>
+            <strong class="text-slate-100 font-black text-sm block">منصة سوق الجوف الزراعي</strong>
+            <span class="text-[10px] text-emerald-400">محافظة الجوف - الجمهورية اليمنية</span>
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          منظومة رقمية رائدة لتطوير سلاسل الإمداد الزراعي وربط مزارعي الحبوب والتمور بأسواق الجملة والاستثمار.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-bold text-slate-200">روابط سريعة</h4>
+        <ul class="space-y-1.5 text-[11px]">
+          <li><a href="pages/03_سوق_المحاصيل_الرئيسي.html" class="hover:text-emerald-400 transition">سوق المحاصيل بالجملة</a></li>
+          <li><a href="pages/17_خريطة_المحاصيل_الجغرافية_GIS.html" class="hover:text-emerald-400 transition">الخارطة الزراعية GIS</a></li>
+          <li><a href="pages/11_بوابة_المستثمر_والفرص.html" class="hover:text-emerald-400 transition">الفرص الاستثمارية</a></li>
+          <li><a href="pages/19_دليل_أسطول_خدمات_النقل.html" class="hover:text-emerald-400 transition">أسطول النقل اللوجستي</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-bold text-slate-200">الذكاء والدعم</h4>
+        <ul class="space-y-1.5 text-[11px]">
+          <li><a href="pages/08_المساعد_الزراعي_الذكي_AI.html" class="hover:text-emerald-400 transition">المساعد الزراعي الذكي AI</a></li>
+          <li><a href="pages/34_أداة_فحص_وتشخيص_أمراض_النبات_بالرؤية_الحاسوبية.html" class="hover:text-emerald-400 transition">أداة فحص النبات بالصور</a></li>
+          <li><a href="pages/21_المركز_الإعلامي_ودليل_مواسم_الجوف.html" class="hover:text-emerald-400 transition">دليل مواسم الزراعة بالجوف</a></li>
+          <li><a href="pages/22_مركز_المساعدة_والأسئلة_الشائعة_والقوانين.html" class="hover:text-emerald-400 transition">مركز المساعدة والأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-bold text-slate-200">جاهزية النشر على GitHub</h4>
+        <p class="text-[11px] leading-relaxed">
+          هذا المشروع معد بالكامل ليعمل بشكل مستقل عبر <strong>GitHub Pages</strong> بدون الحاجة لأي خادم معقد.
+        </p>
+        <div class="pt-1">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-900 border border-slate-700 rounded-lg text-emerald-400 font-mono text-[10px]">
+            <i class="fa-brands fa-github text-white"></i> GitHub Pages Ready
+          </span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-slate-800/80 mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+      <div>جميع الحقوق محفوظة © 2026 منصة سوق الجوف للتسويق والاستثمار الزراعي</div>
+      <div>نظام الواجهات الشامل (58 واجهة) • متوافق 100% مع كافة الشاشات والأجهزة</div>
+    </div>
+  </footer>
+
+  <!-- ==================== CLIENT LOGIC TO RENDER CATALOG ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const catalog = window.SouqPlatform ? window.SouqPlatform.catalog : [];
+      const grid = document.getElementById('catalog-grid');
+      const countEl = document.getElementById('catalog-count');
+      const searchInput = document.getElementById('catalog-search');
+      const filterPills = document.querySelectorAll('.filter-pill');
+
+      let currentFilter = 'all';
+
+      function renderCatalog() {
+        const q = searchInput.value.trim().toLowerCase();
+        grid.innerHTML = '';
+
+        const list = catalog.filter(item => {
+          const matchCat = currentFilter === 'all' || item.category === currentFilter;
+          const matchQ = !q || item.name.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q) || item.id.toLowerCase().includes(q) || item.num.includes(q);
+          return matchCat && matchQ;
+        });
+
+        countEl.textContent = list.length;
+
+        if (list.length === 0) {
+          grid.innerHTML = '<div class="col-span-full py-12 text-center text-slate-400 font-bold"><i class="fa-solid fa-inbox text-3xl mb-2 block"></i>لا توجد واجهات مطابقة للبحث</div>';
+          return;
+        }
+
+        list.forEach(item => {
+          const card = document.createElement('a');
+          card.href = 'pages/' + item.file;
+          card.className = 'bg-white p-5 rounded-3xl border border-slate-200 shadow-xs hover:shadow-lg hover:border-emerald-600 transition group flex flex-col justify-between space-y-3';
+          
+          let badgeColor = 'bg-slate-100 text-slate-700 border-slate-200';
+          if (item.role === 'farmer') badgeColor = 'bg-emerald-50 text-emerald-800 border-emerald-200';
+          if (item.role === 'trader') badgeColor = 'bg-amber-50 text-amber-800 border-amber-200';
+          if (item.role === 'investor') badgeColor = 'bg-sky-50 text-sky-800 border-sky-200';
+          if (item.role === 'carrier') badgeColor = 'bg-purple-50 text-purple-800 border-purple-200';
+          if (item.role === 'admin') badgeColor = 'bg-rose-50 text-rose-800 border-rose-200';
+          if (item.role === 'modal') badgeColor = 'bg-yellow-50 text-yellow-800 border-yellow-200';
+
+          card.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-slate-400">${item.id}</span>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full border ${badgeColor}">${item.category}</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-200 text-emerald-800 flex items-center justify-center text-base shadow-xs shrink-0 group-hover:bg-emerald-800 group-hover:text-white transition">
+                <i class="fa-solid ${item.icon}"></i>
+              </span>
+              <div>
+                <h3 class="font-black text-slate-900 group-hover:text-emerald-900 transition text-sm leading-snug">${item.name}</h3>
+                <p class="text-slate-500 text-[11px] mt-1 leading-relaxed">${item.desc}</p>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-emerald-700">
+              <span>استعراض وتشغيل الواجهة</span>
+              <i class="fa-solid fa-arrow-left group-hover:-translate-x-1.5 transition text-[10px]"></i>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      filterPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          filterPills.forEach(p => p.className = 'filter-pill px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap');
+          pill.className = 'filter-pill px-4 py-2 rounded-xl font-bold bg-agro-800 text-white whitespace-nowrap shadow-sm';
+          currentFilter = pill.getAttribute('data-filter');
+          renderCatalog();
+        });
+      });
+
+      searchInput.addEventListener('input', renderCatalog);
+      renderCatalog();
+    });
+  </script>
+</body>
+</html>
